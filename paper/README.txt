@@ -1,6 +1,6 @@
 Exponential ergodicity and the space-time Gibbs states of one-dimensional probabilistic cellular automata
 Seth Douglas and Nidhal Mghirbi
-Version 1.3.0, December 2026
+Version 1.3.1, December 2026
 
 Build: python -B build.py [--build-dir NEW_OR_EMPTY_DIRECTORY]
 Requires Python 3, pdflatex and the LaTeX packages named in main.tex. No BibTeX run is needed;
