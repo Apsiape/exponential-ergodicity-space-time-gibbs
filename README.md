@@ -1,6 +1,6 @@
 # Exponential ergodicity and the space-time Gibbs states of one-dimensional probabilistic cellular automata
 
-Seth Douglas and Nidhal Mghirbi. Preprint, version 1.3.1, December 2026. [Archive DOI](https://doi.org/10.5281/zenodo.24023363) (all versions); version 1.3.0: [10.5281/zenodo.24782513](https://doi.org/10.5281/zenodo.24782513); version 1.2.0: [10.5281/zenodo.24122307](https://doi.org/10.5281/zenodo.24122307); version 1.1.0: [10.5281/zenodo.24023364](https://doi.org/10.5281/zenodo.24023364).
+Seth Douglas and Nidhal Mghirbi. Preprint, version 1.3.1, December 2026. [Archive DOI](https://doi.org/10.5281/zenodo.24023363) (all versions); version 1.3.1: [10.5281/zenodo.24793263](https://doi.org/10.5281/zenodo.24793263); version 1.3.0: [10.5281/zenodo.24782513](https://doi.org/10.5281/zenodo.24782513); version 1.2.0: [10.5281/zenodo.24122307](https://doi.org/10.5281/zenodo.24122307); version 1.1.0: [10.5281/zenodo.24023364](https://doi.org/10.5281/zenodo.24023364).
 
 ## Abstract
 
